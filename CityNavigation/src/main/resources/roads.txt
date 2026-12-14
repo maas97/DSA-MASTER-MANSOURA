@@ -1,0 +1,6 @@
+Cairo Giza 15
+Cairo Benha 45
+Giza Fayoum 90
+Benha Tanta 50
+Tanta Alexandria 120
+Cairo Alexandria 230
